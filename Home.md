@@ -27,3 +27,10 @@ bindsym --to-code --no-repeat --input-device=<device> Mod1+d exec "obs_hotkeys t
 
 To find the device identifier:
 `swaymsg -t get_inputs` and look at the `Identifier` entry
+
+To select a scene you can't trigger it with it's name because every scene has the same hotkey name.
+
+For this you need to setup a key in the OBS Settings for each Scene selection hotkey and then trigger this key:
+```
+obs_hotkeys sequence OBS_KEY_F1 --shift
+```
